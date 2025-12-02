@@ -1,0 +1,3 @@
+comp1 pass123 Hamza_Khan Gilgit 03001234567 35202-1234567-1 200000 60000 Hamza_Traders 42-TAX-123 3
+comp2 pass456 Maaz_Khan Islamabad 03009876543 35202-9876543-2 200000 75000 Maaz_Corps 35-TAX-456 5
+comp3 pass789 Usman_Chaudhary Lahore 03094502399 35202-1234567-1 200000 65000 Chaudhary_Motors 69-TAX-789 7 
